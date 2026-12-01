@@ -1,0 +1,12 @@
+a {
+  color: #134aa5;
+}
+#list > div {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-block: 0.5rem;
+}
+#status {
+  color: #a32323;
+}

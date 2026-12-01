@@ -105,14 +105,14 @@ const server = createServer(async (req, res) => {
       if (path === "/users") {
         return sendUsers(res);
       }
-    }
 
-    const file = files.get(path);
-    if (file) {
-      const body = await readFile(file.path);
-      res.writeHead(200, { "Content-Type": file.type });
-      res.end(body);
-      return;
+      const file = files.get(path);
+      if (file) {
+        const body = await readFile(file.path);
+        res.writeHead(200, { "Content-Type": file.type });
+        res.end(body);
+        return;
+      }
     }
 
     if (method === "POST" && path === "/user") {
@@ -136,6 +136,8 @@ const server = createServer(async (req, res) => {
       }
       return sendUsers(res);
     }
+
+    sendText(res, 404, "요청 경로를 찾을 수 없습니다.");
   } catch (error: unknown) {
     if (res.destroyed) {
       return; // 요청 도중 연결이 끊기면 응답할 수 없음
