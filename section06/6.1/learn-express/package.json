@@ -1,0 +1,22 @@
+{
+  "name": "nodejs-ch6-6-1-learn-express",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Node.js 교과서 6.1 — Express 시작하기",
+  "type": "commonjs",
+  "scripts": {
+    "start:js": "node js/app.js",
+    "dev:js": "node --watch js/app.js",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "start:ts": "node dist/app.js"
+  },
+  "dependencies": {
+    "express": "^4.22.3"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.25",
+    "@types/node": "^24.0.0",
+    "typescript": "~5.9.3"
+  }
+}

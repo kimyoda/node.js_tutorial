@@ -1,0 +1,23 @@
+{
+  "name": "nodejs-ch5-5-5-package-study",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Node.js 교과서 5.5 — CommonJS 패키지 한 개 만들기",
+  "type": "commonjs",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "demo:js": "node -e \"console.log(require('./js/index.js')())\"",
+    "demo:ts": "node -e \"console.log(require('.')())\"",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "test": "npm run build && node --test test/package.test.cjs",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3"
+  }
+}
