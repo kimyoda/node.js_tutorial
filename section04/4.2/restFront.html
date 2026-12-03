@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <title>REST 사용자 관리</title>
+    <link rel="stylesheet" href="/restFront.css" />
+    <script type="module" src="/restFront.js"></script>
+  </head>
+  <body>
+    <nav><a href="/">홈</a> · <a href="/about">소개</a></nav>
+    <h1>사용자 관리</h1>
+    <form id="form">
+      <label for="username">이름</label>
+      <input id="username" name="username" maxlength="50" required />
+      <button type="submit">등록</button>
+    </form>
+    <p id="status" role="status"></p>
+    <section id="list" aria-label="사용자 목록"></section>
+  </body>
+</html>
